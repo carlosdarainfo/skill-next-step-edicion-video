@@ -26,13 +26,13 @@ Sale de dos fuentes: el **manual de marca de Next Step** ("marca creadora", herm
 ## Recetas por tipo de video
 
 ### A. Giancarlo a cámara (con CTA, el más común)
-1. **0-3 s:** gancho en sticker + una de estas aperturas: fondo cambiado (foto de Malta o de algo que se nombra, en blanco y negro) o **texto gigante detrás de él** ("MALTA" x3 en azul). Efectos: whoosh + impacto.
+1. **0-3 s:** gancho en sticker + una de estas aperturas: fondo cambiado (foto de Malta o de algo que se nombra, a color) o **texto gigante detrás de él** ("MALTA" x3 en azul). Efectos: whoosh + impacto.
 2. **Cuerpo:** subtítulos siempre; cada 2-4 s un cambio: clip de Malta en recuadro (`pip`) o pantalla completa (`apoyo`), cifras gigantes cuando dice un número, preguntas de sección si el video va por puntos, emoji ocasional en momentos irreverentes (😱 🤯 👀 🍺), visor REC para un "detrás de cámaras".
 3. **Cierre (últimos 2-3 s):** CTA en caja negra ("Escríbenos por *WhatsApp*", o la palabra clave que él diga) + ding.
 
 ### B. Testimonio de estudiante
 - Etiqueta con nombre y lo que estudia/dónde ("Laura · Inglés en Sliema") los primeros 3 s.
-- Empieza en blanco y negro y "explota" a color en la primera frase fuerte (`bn` + impacto): es la firma de "antes / después".
+- Abre con una frase fuerte del estudiante + golpe de zoom e impacto (todo a color).
 - Más clips de Malta (la vida del estudiante) en `pip` o `triple` ("Estudiar / Trabajar / Viajar").
 - Si habla en inglés: subtítulos en español. Sin CTA o un CTA suave.
 
@@ -43,7 +43,7 @@ Sale de dos fuentes: el **manual de marca de Next Step** ("marca creadora", herm
 
 ### D. "Como el de Spider-Man" (fondo detrás + explicación)
 - Giancarlo graba frente a una **tela verde** (lo ideal) o frente a una pared lisa (recorte con IA).
-- Se pone **detrás de él la foto o el video** de lo que explica (un póster, una calle de Malta, una captura, un mapa) con `fondo` (bn opcional, zoom lento). Puede cambiar de fondo en cada corte.
+- Se pone **detrás de él la foto o el video** de lo que explica (un póster, una calle de Malta, una captura, un mapa) con `fondo` (a color, zoom lento). Puede cambiar de fondo en cada corte.
 - El título va arriba en sticker y él explica lo que se ve atrás.
 
 ### E. Videos de Malta encima (b-roll)
@@ -56,6 +56,7 @@ Sale de dos fuentes: el **manual de marca de Next Step** ("marca creadora", herm
 Ver `youtube-largo.md`.
 
 ## Lo que NO hacemos
+- **Blanco y negro** (ni en el video ni en los fondos), salvo que Giancarlo lo pida explícitamente.
 - Música de fondo, logos, degradados, colores fuera de la paleta, efectos "plantilla de CapCut" (brillos, partículas, letras 3D).
 - Un texto encima de otro. Si hay cifra, CTA o comparación en pantalla, los subtítulos se ocultan solos.
 - Promesas o cifras que Giancarlo no dijo.

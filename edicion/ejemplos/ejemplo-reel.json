@@ -33,15 +33,8 @@
     "desde": 0.68,
     "hasta": 3.0,
     "modo": "ia",
-    "archivo": "poster malta.jpg",
-    "bn": true
+    "archivo": "poster malta.jpg"
    },
-   "bn": [
-    [
-     0.68,
-     3.0
-    ]
-   ],
    "frases": [
     [
      "Nadie te cuenta esto de *Malta*",

@@ -23,7 +23,7 @@ Ejemplo completo y probado: `<skill>/edicion/ejemplos/ejemplo-reel.json`.
 | `zoom` | `[[0.68, 1.0, "lin"], [5.02, 1.06, "suave"]]` | `[segundo, escala, curva]`. Curvas: `lin`, `suave`, `entra`, `sale`. Golpe: `[2.5,1.0,"lin"],[2.63,1.22,"sale"],[3.2,1.22,"lin"],[3.33,1.0,"sale"]` |
 | `capas` | ver abajo | Qué se ve en cada momento |
 | `fondo` | ver abajo | Cambiar el fondo detrás de la persona |
-| `bn` | `[[0.68, 3.0]]` | Tramos en blanco y negro (al terminar: impacto + "explota" a color) |
+| `bn` | `[[0.68, 3.0]]` | Tramos en blanco y negro (al terminar: impacto + "explota" a color). **No usar salvo que Giancarlo lo pida** |
 | `rec` | `[[0.76, 2.4]]` | Tramos con visor de cámara REC |
 | `frases` | ver abajo | Subtítulos |
 | `elementos` | ver abajo | Textos y gráficos |
@@ -43,9 +43,9 @@ Los cambios de capa llevan un destello corto y un clic solos.
 
 ### Fondo (la persona recortada sobre otra imagen)
 ```json
-"fondo": {"desde": 0.68, "hasta": 3.0, "modo": "ia", "archivo": "poster.jpg", "bn": true, "zoom": 0.08, "oscurecer": 0.2}
+"fondo": {"desde": 0.68, "hasta": 3.0, "modo": "ia", "archivo": "poster.jpg", "zoom": 0.08, "oscurecer": 0.2}
 ```
-`modo`: `ia` (sin tela verde) o `chroma` (tela verde). `archivo`: foto o video (si es video, `"segundo": 4` dice desde dónde). `bn`: fondo en blanco y negro. `zoom`: acercamiento lento del fondo. `oscurecer`: 0-1 para que resalte la persona. Sin `archivo` = fondo negro.
+`modo`: `ia` (sin tela verde) o `chroma` (tela verde). `archivo`: foto o video (si es video, `"segundo": 4` dice desde dónde). `bn: true`: fondo en blanco y negro (solo si Giancarlo lo pide). `zoom`: acercamiento lento del fondo. `oscurecer`: 0-1 para que resalte la persona. Sin `archivo` = fondo negro.
 
 ### Frases (subtítulos)
 - En español, con el tiempo de cada palabra (aparecen al ritmo de la voz): `["Esta máquina es una *giro cero,*", [1.14, 1.44, 1.84, 2.54, 2.74, 2.9]]` — tantos tiempos como palabras.

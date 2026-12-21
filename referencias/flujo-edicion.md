@@ -29,7 +29,7 @@ Abre `video.json` y, siguiendo `estilo-next-step.md` (receta del tipo de video) 
 2. **Reescribe el gancho** (`titulo` del primer corte) con `guiones-y-ganchos.md`: concreto, que diga de qué trata, máx. ~7 palabras, una palabra en `*azul*`.
 3. **Traduce** todas las frases `[EN] …` al español (ver abajo).
 4. Marca en `*azul*` 1-2 palabras clave por frase en los subtítulos.
-5. Agrega lo visual según la receta: fondo/texto detrás en la apertura, clips de Malta cuando se nombra un lugar, cifras cuando dice números, preguntas de sección, emoji, REC, blanco y negro → color, CTA final.
+5. Agrega lo visual según la receta: fondo/texto detrás en la apertura, clips de Malta cuando se nombra un lugar, cifras cuando dice números, preguntas de sección, emoji, REC, CTA final. Todo a color (blanco y negro solo si Giancarlo lo pide).
 6. Ajusta `centro` si la cara no está en [0.5, 0.3] (mira las miniaturas).
 7. Golpes de zoom en las palabras fuertes.
 Muéstrale a Giancarlo un resumen corto (tabla: segundo · qué se ve · qué texto) y sigue.
