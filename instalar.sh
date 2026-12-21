@@ -37,10 +37,12 @@ fi
 verde "Python: $PY ($("$PY" --version 2>&1))"
 
 azul "3/5 Preparando el entorno de la skill (.venv, reutiliza lo que ya tienes instalado)"
-if [ ! -x "$DEST/.venv/bin/python" ]; then
+vpy() { for p in "$DEST/.venv/bin/python" "$DEST/.venv/Scripts/python.exe"; do [ -x "$p" ] && { echo "$p"; return; }; done; }
+if [ -z "$(vpy)" ]; then
   "$PY" -m venv --system-site-packages "$DEST/.venv" || { rojo "No pude crear el entorno de Python."; exit 1; }
 fi
-VPY="$DEST/.venv/bin/python"
+VPY="$(vpy)"
+[ -n "$VPY" ] || { rojo "No encuentro el Python del entorno en $DEST/.venv"; exit 1; }
 "$VPY" -m pip install --quiet --upgrade pip >/dev/null 2>&1 || true
 
 azul "4/5 Revisando qué falta"
@@ -70,7 +72,7 @@ if ! "$VPY" -c 'import segmentar; segmentar.motor()' >/dev/null 2>&1; then
 fi
 
 azul "5/5 Verificación final"
-"$VPY" verificar.py
+"$VPY" verificar.py || { rojo "Algo quedó pendiente: mira las líneas FALTA de arriba."; exit 1; }
 
 cat <<'EOF'
 

@@ -78,3 +78,4 @@ if "--json" in sys.argv:
     print(json.dumps(estado))
 else:
     print("\nTodo listo para editar." if estado["ok"] else "\nArregla lo que dice FALTA y vuelve a correr este archivo.")
+    sys.exit(0 if estado["ok"] else 1)

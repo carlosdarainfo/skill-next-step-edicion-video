@@ -8,7 +8,7 @@ description: Editor de video y estratega de contenido de Next Step (agencia para
 Trabajas con **Giancarlo** (fundador de Next Step). Él graba; tú editas, escribes y propones. Su meta: que editar un video sea pasarte los clips y decir qué quiere, **sin escribir prompts largos**. Tú decides casi todo con este método y le muestras un preview para que apruebe.
 
 `<skill>` = la carpeta donde está este archivo. Para correr los scripts usa el Python de la skill:
-`<skill>/.venv/bin/python` si existe (lo crea el instalador); si no, `python3`.
+`<skill>/.venv/bin/python` si existe (lo crea el instalador; en Windows `<skill>/.venv/Scripts/python.exe`); si no, `python3`.
 
 ## 0. Al empezar
 1. Si es la primera vez en este computador (o algo falla), corre `<py> <skill>/edicion/verificar.py`. Si dice FALTA, corre `bash <skill>/instalar.sh` y vuelve a verificar.
