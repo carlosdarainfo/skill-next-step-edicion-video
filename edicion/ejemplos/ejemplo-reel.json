@@ -1,0 +1,316 @@
+{
+ "_nota": "Ejemplo probado con todas las funciones. Los tiempos son segundos de cada clip original (transcripcion.md).",
+ "formato": "vertical",
+ "fps": 30,
+ "cortes": [
+  {
+   "archivo": "1.MOV",
+   "ini": 0.68,
+   "fin": 5.02,
+   "centro": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    [
+     0.68,
+     1.0,
+     "lin"
+    ],
+    [
+     5.02,
+     1.06,
+     "suave"
+    ]
+   ],
+   "capas": [
+    [
+     0.68,
+     "full"
+    ]
+   ],
+   "fondo": {
+    "desde": 0.68,
+    "hasta": 3.0,
+    "modo": "ia",
+    "archivo": "poster malta.jpg",
+    "bn": true
+   },
+   "bn": [
+    [
+     0.68,
+     3.0
+    ]
+   ],
+   "frases": [
+    [
+     "Nadie te cuenta esto de *Malta*",
+     [
+      1.3,
+      1.5,
+      1.7,
+      1.86,
+      2.0,
+      2.2
+     ]
+    ],
+    [
+     "y yo lo viví en carne propia.",
+     [
+      2.42,
+      2.6,
+      2.75,
+      2.92,
+      3.1,
+      3.5,
+      3.94
+     ]
+    ]
+   ],
+   "elementos": [
+    {
+     "tipo": "titulo",
+     "desde": 0.68,
+     "hasta": 3.0,
+     "texto": "Lo que nadie te dice de *Malta*"
+    },
+    {
+     "tipo": "detras",
+     "desde": 3.0,
+     "hasta": 5.02,
+     "texto": "MALTA",
+     "repetir": 3,
+     "color": "azul"
+    }
+   ],
+   "salida": {
+    "tipo": "destello"
+   }
+  },
+  {
+   "archivo": "2.MOV",
+   "ini": 0.76,
+   "fin": 9.2,
+   "centro": [
+    0.5,
+    0.3
+   ],
+   "zoom": [
+    [
+     0.76,
+     1.0,
+     "lin"
+    ],
+    [
+     2.5,
+     1.0,
+     "lin"
+    ],
+    [
+     2.63,
+     1.22,
+     "sale"
+    ],
+    [
+     3.2,
+     1.22,
+     "lin"
+    ],
+    [
+     3.33,
+     1.0,
+     "sale"
+    ]
+   ],
+   "capas": [
+    [
+     0.76,
+     "full"
+    ],
+    [
+     3.5,
+     "pip",
+     "sliema playa",
+     3.0,
+     {
+      "pos": "arriba"
+     }
+    ],
+    [
+     5.5,
+     "triple",
+     [
+      "sliema playa",
+      "valletta calles",
+      "st julians puerto"
+     ],
+     [
+      2,
+      4,
+      3
+     ],
+     [
+      "Estudiar",
+      "Trabajar",
+      "Viajar"
+     ]
+    ],
+    [
+     7.4,
+     "dividida",
+     "valletta calles",
+     2.0,
+     0.5
+    ]
+   ],
+   "rec": [
+    [
+     0.76,
+     2.4
+    ]
+   ],
+   "frases": [
+    [
+     "Llegué con dos maletas y *cero* plan,",
+     [
+      1.14,
+      1.44,
+      1.64,
+      1.84,
+      2.54,
+      2.74,
+      2.9
+     ]
+    ],
+    [
+     "y en tres meses ya estaba trabajando mientras estudiaba",
+     [
+      3.6,
+      3.74,
+      3.84,
+      4.4,
+      4.62,
+      4.82,
+      5.04,
+      5.3,
+      5.68
+     ]
+    ]
+   ],
+   "elementos": [
+    {
+     "tipo": "etiqueta",
+     "desde": 1.0,
+     "hasta": 3.4,
+     "texto": "Giancarlo",
+     "sub": "Fundador · Next Step"
+    },
+    {
+     "tipo": "emoji",
+     "desde": 2.6,
+     "hasta": 3.4,
+     "texto": "😱"
+    },
+    {
+     "tipo": "cifra",
+     "desde": 8.2,
+     "hasta": 9.2,
+     "texto": "€26 al mes",
+     "sub": "transporte ilimitado por"
+    }
+   ],
+   "salida": {
+    "tipo": "zoom"
+   }
+  },
+  {
+   "archivo": "3.MOV",
+   "ini": 0.0,
+   "fin": 2.16,
+   "_idioma": "en",
+   "capas": [
+    [
+     0.0,
+     "apoyo",
+     "st julians puerto",
+     1.0,
+     0.5
+    ]
+   ],
+   "frases": [
+    [
+     "*Malta* es el mejor lugar para estudiar inglés.",
+     0.0,
+     2.16
+    ]
+   ],
+   "elementos": [
+    {
+     "tipo": "pregunta",
+     "desde": 0.0,
+     "hasta": 2.1,
+     "texto": "¿Por qué Malta?"
+    }
+   ],
+   "salida": {
+    "tipo": "barrido",
+    "cuadros": 9,
+    "signo": 1
+   }
+  },
+  {
+   "archivo": "3.MOV",
+   "ini": 2.56,
+   "fin": 6.28,
+   "_idioma": "en",
+   "zoom": [
+    [
+     2.56,
+     1.14,
+     "lin"
+    ],
+    [
+     6.28,
+     1.18,
+     "suave"
+    ]
+   ],
+   "frases": [
+    [
+     "El clima es increíble y puedes trabajar mientras estudias.",
+     2.56,
+     6.1
+    ]
+   ],
+   "elementos": [
+    {
+     "tipo": "comparar",
+     "desde": 2.6,
+     "hasta": 4.2,
+     "a": [
+      "Irlanda",
+      "€1.200"
+     ],
+     "b": [
+      "Malta",
+      "€750"
+     ]
+    },
+    {
+     "tipo": "imagen",
+     "desde": 4.3,
+     "hasta": 5.2,
+     "archivo": "poster malta.jpg",
+     "rot": -3
+    },
+    {
+     "tipo": "cta",
+     "desde": 5.2,
+     "hasta": 6.28,
+     "texto": "Escríbenos por *WhatsApp*"
+    }
+   ]
+  }
+ ],
+ "efectos": "auto"
+}
